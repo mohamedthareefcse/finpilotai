@@ -1,0 +1,10 @@
+{
+  "name": "financeproj-root",
+  "version": "1.0.0",
+  "description": "Root package.json to run frontend and backend concurrently",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "cd backend && .venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --port 8080",
+    "dev": "npx concurrently \"npm run dev:frontend\" \"npm run dev:backend\""
+  }
+}
